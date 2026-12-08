@@ -80,3 +80,6 @@ An interactive web application built with Python and Streamlit that analyzes PDF
 ## Author
 
 AI Resume Analyzer Project
+## Application Screenshot
+
+![AI Resume Analyzer](resume-analyzer.png)
